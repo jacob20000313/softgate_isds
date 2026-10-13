@@ -1,0 +1,19 @@
+{
+ "metric": "T_gap",
+ "rule": "tertile over all screened datasets",
+ "cut_low": 22.762962962962952,
+ "cut_high": 38.87407407407408,
+ "n_datasets": 122,
+ "computed_at": "2026-08-09 18:00:00",
+ "uses_model_accuracy": false,
+ "layer1": [
+  "S_spec",
+  "S_fisher",
+  "S_ent",
+  "S_harm",
+  "S_acf"
+ ],
+ "w_neigh": 2,
+ "n_harm": 3,
+ "cv_folds": 5
+}

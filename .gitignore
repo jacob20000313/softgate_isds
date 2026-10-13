@@ -1,0 +1,4 @@
+# UCR and OpenML caches are not redistributed (see README.md, Data).
+cache/
+__pycache__/
+.ipynb_checkpoints/

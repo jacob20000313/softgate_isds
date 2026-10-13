@@ -1,0 +1,4 @@
+pair,n,mean,wins,losses,p,d_sign,p_tost,delta_min,p_holm,bench,p_tost_holm,판정
+SinLU_trained - SinLU_frozen,3,0.9377664109121909,1,0,1.0,0.3333333333333333,0.625,,1.0,UCR123,0.625,SMOKE -- 판정 안 함
+PA_trained - PA_frozen,3,0.0,0,0,1.0,0.0,0.0,7.62939453125e-05,1.0,UCR123,0.0,SMOKE -- 판정 안 함
+PA_trained_search - PA_static,3,0.0,0,0,1.0,0.0,0.0,7.62939453125e-05,1.0,UCR123 탐색 8:8,0.0,SMOKE -- 판정 안 함

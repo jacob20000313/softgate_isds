@@ -1,0 +1,7 @@
+alpha,quantity,warped_cells,matched,periodic_minus_warped,p,p_holm
+2.0,PA_trained,3,2,-2.5841666666666674,0.5,1.0
+2.0,PA_frozen,3,2,-2.5566666666666675,0.5,1.0
+2.0,POLY_trained,3,2,0.2525000000000013,1.0,1.0
+2.0,POLY_frozen,3,2,0.2624999999999982,1.0,1.0
+2.0,PA_frozen - POLY_frozen,3,2,-2.819166666666665,0.5,1.0
+2.0,PA_trained - POLY_trained,3,2,-2.8366666666666687,0.5,1.0

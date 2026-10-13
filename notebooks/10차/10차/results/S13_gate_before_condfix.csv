@@ -1,0 +1,91 @@
+dataset,L,split,seed,acc,chance,n_train,n_test,note
+CWRU,2048,same_load,42,100.0,25.0,528.0,272.0,
+CWRU,2048,same_load,123,100.0,25.0,528.0,272.0,
+CWRU,2048,same_load,7,98.8970588235294,25.0,528.0,272.0,
+CWRU,2048,cross_load,42,,,,,분할 불가
+CWRU,2048,cross_load,123,,,,,분할 불가
+CWRU,2048,cross_load,7,,,,,분할 불가
+CWRU,1024,same_load,42,99.82142857142856,25.0,1056.0,560.0,
+CWRU,1024,same_load,123,100.0,25.0,1056.0,560.0,
+CWRU,1024,same_load,7,99.28571428571428,25.0,1056.0,560.0,
+CWRU,1024,cross_load,42,,,,,분할 불가
+CWRU,1024,cross_load,123,,,,,분할 불가
+CWRU,1024,cross_load,7,,,,,분할 불가
+CWRU,512,same_load,42,100.0,25.0,2112.0,1136.0,
+CWRU,512,same_load,123,100.0,25.0,2112.0,1136.0,
+CWRU,512,same_load,7,100.0,25.0,2112.0,1136.0,
+CWRU,512,cross_load,42,,,,,분할 불가
+CWRU,512,cross_load,123,,,,,분할 불가
+CWRU,512,cross_load,7,,,,,분할 불가
+CWRU,256,same_load,42,100.0,25.0,4240.0,2000.0,
+CWRU,256,same_load,123,100.0,25.0,4240.0,2000.0,
+CWRU,256,same_load,7,100.0,25.0,4240.0,2000.0,
+CWRU,256,cross_load,42,,,,,분할 불가
+CWRU,256,cross_load,123,,,,,분할 불가
+CWRU,256,cross_load,7,,,,,분할 불가
+CWRU,128,same_load,42,100.0,25.0,6000.0,2000.0,
+CWRU,128,same_load,123,100.0,25.0,6000.0,2000.0,
+CWRU,128,same_load,7,100.0,25.0,6000.0,2000.0,
+CWRU,128,cross_load,42,,,,,분할 불가
+CWRU,128,cross_load,123,,,,,분할 불가
+CWRU,128,cross_load,7,,,,,분할 불가
+Paderborn,2048,same_load,42,99.85,33.35,6000.0,2000.0,
+Paderborn,2048,same_load,123,99.8,33.35,6000.0,2000.0,
+Paderborn,2048,same_load,7,99.8,33.35,6000.0,2000.0,
+Paderborn,2048,cross_load,42,,,,,분할 불가
+Paderborn,2048,cross_load,123,,,,,분할 불가
+Paderborn,2048,cross_load,7,,,,,분할 불가
+Paderborn,1024,same_load,42,98.8,33.35,6000.0,2000.0,
+Paderborn,1024,same_load,123,98.75,33.35,6000.0,2000.0,
+Paderborn,1024,same_load,7,98.85,33.35,6000.0,2000.0,
+Paderborn,1024,cross_load,42,,,,,분할 불가
+Paderborn,1024,cross_load,123,,,,,분할 불가
+Paderborn,1024,cross_load,7,,,,,분할 불가
+Paderborn,512,same_load,42,94.55,33.35,6000.0,2000.0,
+Paderborn,512,same_load,123,94.9,33.35,6000.0,2000.0,
+Paderborn,512,same_load,7,94.7,33.35,6000.0,2000.0,
+Paderborn,512,cross_load,42,,,,,분할 불가
+Paderborn,512,cross_load,123,,,,,분할 불가
+Paderborn,512,cross_load,7,,,,,분할 불가
+Paderborn,256,same_load,42,89.3,33.35,6000.0,2000.0,
+Paderborn,256,same_load,123,89.8,33.35,6000.0,2000.0,
+Paderborn,256,same_load,7,89.4,33.35,6000.0,2000.0,
+Paderborn,256,cross_load,42,,,,,분할 불가
+Paderborn,256,cross_load,123,,,,,분할 불가
+Paderborn,256,cross_load,7,,,,,분할 불가
+Paderborn,128,same_load,42,84.25,33.35,6000.0,2000.0,
+Paderborn,128,same_load,123,84.55,33.35,6000.0,2000.0,
+Paderborn,128,same_load,7,84.3,33.35,6000.0,2000.0,
+Paderborn,128,cross_load,42,,,,,분할 불가
+Paderborn,128,cross_load,123,,,,,분할 불가
+Paderborn,128,cross_load,7,,,,,분할 불가
+MAFAULDA,2048,same_load,42,100.0,33.333333333333336,1632.0,864.0,
+MAFAULDA,2048,same_load,123,99.53703703703704,33.333333333333336,1632.0,864.0,
+MAFAULDA,2048,same_load,7,100.0,33.333333333333336,1632.0,864.0,
+MAFAULDA,2048,cross_load,42,,,,,분할 불가
+MAFAULDA,2048,cross_load,123,,,,,분할 불가
+MAFAULDA,2048,cross_load,7,,,,,분할 불가
+MAFAULDA,1024,same_load,42,100.0,33.333333333333336,3264.0,1752.0,
+MAFAULDA,1024,same_load,123,100.0,33.333333333333336,3264.0,1752.0,
+MAFAULDA,1024,same_load,7,99.94292237442924,33.333333333333336,3264.0,1752.0,
+MAFAULDA,1024,cross_load,42,,,,,분할 불가
+MAFAULDA,1024,cross_load,123,,,,,분할 불가
+MAFAULDA,1024,cross_load,7,,,,,분할 불가
+MAFAULDA,512,same_load,42,99.95,33.35,6000.0,2000.0,
+MAFAULDA,512,same_load,123,99.75,33.35,6000.0,2000.0,
+MAFAULDA,512,same_load,7,99.95,33.35,6000.0,2000.0,
+MAFAULDA,512,cross_load,42,,,,,분할 불가
+MAFAULDA,512,cross_load,123,,,,,분할 불가
+MAFAULDA,512,cross_load,7,,,,,분할 불가
+MAFAULDA,256,same_load,42,99.55,33.35,6000.0,2000.0,
+MAFAULDA,256,same_load,123,99.15,33.35,6000.0,2000.0,
+MAFAULDA,256,same_load,7,99.8,33.35,6000.0,2000.0,
+MAFAULDA,256,cross_load,42,,,,,분할 불가
+MAFAULDA,256,cross_load,123,,,,,분할 불가
+MAFAULDA,256,cross_load,7,,,,,분할 불가
+MAFAULDA,128,same_load,42,96.8,33.35,6000.0,2000.0,
+MAFAULDA,128,same_load,123,97.05,33.35,6000.0,2000.0,
+MAFAULDA,128,same_load,7,97.15,33.35,6000.0,2000.0,
+MAFAULDA,128,cross_load,42,,,,,분할 불가
+MAFAULDA,128,cross_load,123,,,,,분할 불가
+MAFAULDA,128,cross_load,7,,,,,분할 불가

@@ -1,0 +1,3 @@
+# Store every file byte-for-byte: the SHA-256 digests in
+# preregistrations/evidence_manifest.csv must match a fresh clone.
+* -text

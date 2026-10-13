@@ -1,0 +1,7 @@
+dataset,n_train,log_cyc
+GunPoint,50,0.0
+ECG200,100,0.7758496250072117
+TwoLeadECG,23,0.5652173913043478
+Coffee,28,0.0
+BeetleFly,20,2.095128471496697
+Chinatown,20,0.1

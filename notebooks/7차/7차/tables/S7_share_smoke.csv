@@ -1,0 +1,4 @@
+dataset,silu,global,layer,chan_same,chan_div
+ECG200,72.0,68.0,68.0,68.0,72.0
+GunPoint,52.667,52.667,52.667,52.667,53.333
+TwoLeadECG,50.132,52.239,52.239,52.239,61.018

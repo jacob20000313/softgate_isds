@@ -1,0 +1,14 @@
+dataset,log_cyc,cycles_median,group,정성
+Earthquakes,5.8457,88.5,strong,strong
+FordB,4.4503,21.0,strong,strong
+FordA,4.3412,20.0,strong,strong
+PhalangesOutlinesCorrect,1.3029,3.0,moderate,weak
+ECG5000,1.0546,2.0,moderate,moderate
+NonInvasiveFetalECGThorax1,1.0003,2.0,moderate,strong
+ECG200,0.7758,2.0,weak,moderate
+TwoLeadECG,0.5652,2.0,weak,moderate
+Wafer,0.4204,1.0,weak,weak
+StarLightCurves,0.323,1.0,weak,moderate
+ChlorineConcentration,0.0564,1.0,weak,weak
+HandOutlines,0.0166,1.0,weak,weak
+GunPoint,0.0,1.0,weak,weak
