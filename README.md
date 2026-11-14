@@ -1,14 +1,25 @@
 # softgate_isds
 
-Code, per-run results, and registration records for the manuscript
-*What Does Gate-Transition Learning Contribute? Separating Initial-Shape and
-Learning Effects in Learnable Activation Functions*.
+Code, per-run results, and pre-specification records for the manuscript
+*Learning or Initial Shape? Separating the Sources of Gain in Learnable
+Activation Functions*.
+
+The experiments were first written up as one combined manuscript (*What Does
+Gate-Transition Learning Contribute? …*), which was later split in two. This
+repository supports the first paper. Rounds whose results belong to a companion
+study (where a periodic term should act, distribution shift) are kept here
+unchanged, because the record of every round is part of the evidence.
 
 | Path | Contents |
 |---|---|
-| `preregistrations/` | Records for the thirty-seven registered endpoints of Table 14, how each record was kept, and `evidence_manifest.csv` (file times and SHA-256 digests). Start with its `README.md`. |
-| `notebooks/<N>차/` | One folder per experimental round (`N차` = round *N*), copied without edits: the Colab notebooks, per-run results (`results/`), aggregate tables (`tables/`), figures (`figs/`), and for rounds 12–16 the standalone registration document and the run log. |
-| `figures/` | The figure files used in the paper and supplement, and the scripts that draw Figures 1–3 of the main text and two figures of the supplement. |
+| `paper1/` | Scripts, figures and tables of the paper: `make_fig_contrasts.py` rebuilds every trained-versus-frozen contrast from the per-run results in `notebooks/` and writes the 95% dataset-bootstrap intervals (`contrast_intervals.csv`), the per-dataset differences (`per_dataset_contrasts.csv`) and Fig. 4; `make_fig_decomp.py` draws Fig. 1. |
+| `preregistrations/` | The dated internal records written before the runs, how each was kept, and `evidence_manifest.csv` (file times and SHA-256 digests). They list thirty-seven endpoints of the combined manuscript (its Table 14); the endpoints that concern the paper are in its Supplementary Section S6. Start with its `README.md`. |
+| `notebooks/<N>차/` | One folder per experimental round (`N차` = round *N*), copied without edits: the Colab notebooks, per-run results (`results/`), aggregate tables (`tables/`), figures (`figs/`), and for rounds 12–16 the standalone record and the run log. |
+| `figures/` | Figure files and scripts of the combined manuscript. |
+
+"Registered" and "registration" in the folder names and notebooks mean these
+dated internal records; they are not entries in a third-party registry, and the
+paper calls the endpoints *pre-specified*.
 
 Folder names, file names, and notebook comments are partly in Korean.
 Experiment IDs `S1`–`S29` below are the IDs used inside the notebooks and result
@@ -69,7 +80,7 @@ print(len(rows) - len(bad), "of", len(rows), "files match", bad)
 
 ## Not in this repository
 
-The 50-dataset OpenML benchmark of Sections 4.2–4.3 (Tables 5 and 6 of the main
-text; Sections S2–S3 of the supplement) was run on a co-author's machine, and its
-code and per-run results are not yet included. The tabular trained-versus-frozen
+The 50-dataset OpenML benchmark standing (Supplementary Section S7 of the paper)
+was run on a co-author's machine, and its code and per-run results are not yet
+included. The tabular trained-versus-frozen
 controls (rounds 10 and 12) are.
