@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite this repository and the accompanying paper."
+title: "Code, per-run results, and pre-specification records for \"Learning or Initial Shape? Separating the Sources of Gain in Learnable Activation Functions\""
+type: software
+authors:
+  - given-names: Seung Yoon
+    family-names: Jeon
+    affiliation: "Sejong University, Department of Mechanical Engineering"
+  - given-names: Jehui
+    family-names: Kim
+    affiliation: "Sejong University, Department of Physics and Astronomy"
+  - given-names: Jin Hee
+    family-names: Yoon
+    affiliation: "Sejong University, Department of Artificial Intelligence and Information Technology"
+  - given-names: Sung-Kwun
+    family-names: Oh
+    affiliation: "Linyi University, School of Automation and Electrical Engineering; University of Suwon, Department of Electrical Engineering"
+repository-code: "https://github.com/jacob20000313/softgate_isds"
