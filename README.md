@@ -84,3 +84,11 @@ The 50-dataset OpenML benchmark standing (Supplementary Section S7 of the paper)
 was run on a co-author's machine, and its code and per-run results are not yet
 included. The tabular trained-versus-frozen
 controls (rounds 10 and 12) are.
+
+## License
+
+The code (notebooks and `.py` scripts) is released under the MIT License
+(`LICENSE`). The result files, tables, figures, and pre-specification records
+are released under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0; `LICENSE-DATA`). The datasets themselves (UCR, OpenML, CWRU,
+Paderborn, MaFaulDa) are not part of this repository and keep their own terms.

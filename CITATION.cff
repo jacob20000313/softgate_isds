@@ -16,3 +16,6 @@ authors:
     family-names: Oh
     affiliation: "Linyi University, School of Automation and Electrical Engineering; University of Suwon, Department of Electrical Engineering"
 repository-code: "https://github.com/jacob20000313/softgate_isds"
+license:
+  - MIT
+  - CC-BY-4.0
