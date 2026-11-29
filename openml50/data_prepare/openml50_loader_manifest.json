@@ -1,0 +1,2092 @@
+[
+  {
+    "name": "adult",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\adult.npz",
+    "source_sha256": "473f7f14a1bf735b6110d7f27eebd9c5b50168be751231dfaa0aa55dc8183558",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 104,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 29304,
+      "val": 9769,
+      "test": 9769
+    },
+    "class_counts": {
+      "train": [
+        22292,
+        7012
+      ],
+      "val": [
+        7432,
+        2337
+      ],
+      "test": [
+        7431,
+        2338
+      ]
+    }
+  },
+  {
+    "name": "australian",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\australian.npz",
+    "source_sha256": "bd50766ed6a8f7b67d2cfb7cd9d85389d5d5d99f04c0f0a4d0f26b7412c62daa",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 44,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 414,
+      "val": 138,
+      "test": 138
+    },
+    "class_counts": {
+      "train": [
+        184,
+        230
+      ],
+      "val": [
+        62,
+        76
+      ],
+      "test": [
+        61,
+        77
+      ]
+    }
+  },
+  {
+    "name": "bank_marketing",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\bank_marketing.npz",
+    "source_sha256": "2c058d6d6027d327f7db567e71215d4d0d3f7b2ca44a926f452619f903247529",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 51,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 27126,
+      "val": 9042,
+      "test": 9043
+    },
+    "class_counts": {
+      "train": [
+        23953,
+        3173
+      ],
+      "val": [
+        7984,
+        1058
+      ],
+      "test": [
+        7985,
+        1058
+      ]
+    }
+  },
+  {
+    "name": "banknote_authentication",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\banknote_authentication.npz",
+    "source_sha256": "0e6560c9544506f7e64b5ab5c7656cbbdb8fe111b7a550d11ec4076690a0f3d9",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 4,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 822,
+      "val": 275,
+      "test": 275
+    },
+    "class_counts": {
+      "train": [
+        456,
+        366
+      ],
+      "val": [
+        153,
+        122
+      ],
+      "test": [
+        153,
+        122
+      ]
+    }
+  },
+  {
+    "name": "bioresponse",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\bioresponse.npz",
+    "source_sha256": "ada0291c5efbe1c9fb42cf1c6c1b64d5dbed1b5d4299a14381970a538e7dbecf",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 1776,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 2250,
+      "val": 750,
+      "test": 751
+    },
+    "class_counts": {
+      "train": [
+        1030,
+        1220
+      ],
+      "val": [
+        343,
+        407
+      ],
+      "test": [
+        344,
+        407
+      ]
+    }
+  },
+  {
+    "name": "breast_cancer",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\breast_cancer.npz",
+    "source_sha256": "e8e248404511f9b44bd6c9d82aa34701fff5e2169e12932f5e97a65d65e0f354",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 30,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 341,
+      "val": 114,
+      "test": 114
+    },
+    "class_counts": {
+      "train": [
+        214,
+        127
+      ],
+      "val": [
+        71,
+        43
+      ],
+      "test": [
+        72,
+        42
+      ]
+    }
+  },
+  {
+    "name": "car",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\car.npz",
+    "source_sha256": "e328bbdf27927ad22d1345930d14199c63c776811b6bf13c161ed731b0410792",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 21,
+    "num_classes": 4,
+    "original_classes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "split": {
+      "train": 1036,
+      "val": 346,
+      "test": 346
+    },
+    "class_counts": {
+      "train": [
+        230,
+        41,
+        726,
+        39
+      ],
+      "val": [
+        77,
+        14,
+        242,
+        13
+      ],
+      "test": [
+        77,
+        14,
+        242,
+        13
+      ]
+    }
+  },
+  {
+    "name": "climate_model_crashes",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\climate_model_crashes.npz",
+    "source_sha256": "85c77d8cbd0fb5312b15bd3f42f810fad2c2bbcccb1855ffe869a147da55e726",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 18,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 324,
+      "val": 108,
+      "test": 108
+    },
+    "class_counts": {
+      "train": [
+        28,
+        296
+      ],
+      "val": [
+        9,
+        99
+      ],
+      "test": [
+        9,
+        99
+      ]
+    }
+  },
+  {
+    "name": "cnae_9",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\cnae_9.npz",
+    "source_sha256": "17bb3933e82aa6d77586dfeddb57e0848e025114ac189055c9f15e775b21b70e",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 856,
+    "num_classes": 9,
+    "original_classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "split": {
+      "train": 648,
+      "val": 216,
+      "test": 216
+    },
+    "class_counts": {
+      "train": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "val": [
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "test": [
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24
+      ]
+    }
+  },
+  {
+    "name": "connect_4",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\connect_4.npz",
+    "source_sha256": "790b27f87b34a27580e8d89cc978f23f4b0a0a33db02b1fe81bc0f6dacc96a2f",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 126,
+    "num_classes": 3,
+    "original_classes": [
+      0,
+      1,
+      2
+    ],
+    "split": {
+      "train": 40533,
+      "val": 13512,
+      "test": 13512
+    },
+    "class_counts": {
+      "train": [
+        3869,
+        9981,
+        26683
+      ],
+      "val": [
+        1290,
+        3327,
+        8895
+      ],
+      "test": [
+        1290,
+        3327,
+        8895
+      ]
+    }
+  },
+  {
+    "name": "credit_g",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\credit_g.npz",
+    "source_sha256": "f07a908036fa496290ef84400c7855bb9a5d3c9e4b3b711bd670a416ea74db92",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 61,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 600,
+      "val": 200,
+      "test": 200
+    },
+    "class_counts": {
+      "train": [
+        180,
+        420
+      ],
+      "val": [
+        60,
+        140
+      ],
+      "test": [
+        60,
+        140
+      ]
+    }
+  },
+  {
+    "name": "electricity",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\electricity.npz",
+    "source_sha256": "ad7f063a4e904e3167fd4f71ddfed800a21a2404222cf738378d428ed1ec4466",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 14,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 27186,
+      "val": 9063,
+      "test": 9063
+    },
+    "class_counts": {
+      "train": [
+        15645,
+        11541
+      ],
+      "val": [
+        5215,
+        3848
+      ],
+      "test": [
+        5215,
+        3848
+      ]
+    }
+  },
+  {
+    "name": "first_order_theorem_proving",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\first_order_theorem_proving.npz",
+    "source_sha256": "7f43680c614bb67740537ed1b6204639bb9ab3ce0f215c7b45d8b01d71f687b4",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 51,
+    "num_classes": 6,
+    "original_classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "split": {
+      "train": 3670,
+      "val": 1224,
+      "test": 1224
+    },
+    "class_counts": {
+      "train": [
+        653,
+        292,
+        448,
+        371,
+        374,
+        1532
+      ],
+      "val": [
+        218,
+        97,
+        150,
+        123,
+        125,
+        511
+      ],
+      "test": [
+        218,
+        97,
+        150,
+        123,
+        125,
+        511
+      ]
+    }
+  },
+  {
+    "name": "gisette",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\gisette.npz",
+    "source_sha256": "854b3e5abddf933b2efff426d06871658c1e7c841ab9840c191507d8581e1abe",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 5000,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 4200,
+      "val": 1400,
+      "test": 1400
+    },
+    "class_counts": {
+      "train": [
+        2100,
+        2100
+      ],
+      "val": [
+        700,
+        700
+      ],
+      "test": [
+        700,
+        700
+      ]
+    }
+  },
+  {
+    "name": "glass",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\glass.npz",
+    "source_sha256": "3b0608acb9e06ef3762e96171b788be694a83d6062815dbbd42f718bb4d2213d",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 9,
+    "num_classes": 6,
+    "original_classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "split": {
+      "train": 128,
+      "val": 43,
+      "test": 43
+    },
+    "class_counts": {
+      "train": [
+        42,
+        46,
+        8,
+        17,
+        5,
+        10
+      ],
+      "val": [
+        14,
+        15,
+        2,
+        6,
+        2,
+        4
+      ],
+      "test": [
+        14,
+        15,
+        3,
+        6,
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "name": "haberman",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\haberman.npz",
+    "source_sha256": "88942632ea59abcbad7a4f57db268a5cef421dd8e9dcce8c5f35c014297a0efe",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 3,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 183,
+      "val": 61,
+      "test": 62
+    },
+    "class_counts": {
+      "train": [
+        134,
+        49
+      ],
+      "val": [
+        45,
+        16
+      ],
+      "test": [
+        46,
+        16
+      ]
+    }
+  },
+  {
+    "name": "har",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\har.npz",
+    "source_sha256": "9deb2e0898ec85020c6092086143ba1a6ccc122ebce58548eb2211773626e7a5",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 561,
+    "num_classes": 6,
+    "original_classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "split": {
+      "train": 6179,
+      "val": 2060,
+      "test": 2060
+    },
+    "class_counts": {
+      "train": [
+        1033,
+        926,
+        844,
+        1066,
+        1144,
+        1166
+      ],
+      "val": [
+        345,
+        309,
+        281,
+        355,
+        381,
+        389
+      ],
+      "test": [
+        344,
+        309,
+        281,
+        356,
+        381,
+        389
+      ]
+    }
+  },
+  {
+    "name": "ionosphere",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\ionosphere.npz",
+    "source_sha256": "f852c1ec9a7cca1c20d6826371eb0e4a020bc01941c708ac0e902a00f6ff6609",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 34,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 210,
+      "val": 70,
+      "test": 71
+    },
+    "class_counts": {
+      "train": [
+        76,
+        134
+      ],
+      "val": [
+        25,
+        45
+      ],
+      "test": [
+        25,
+        46
+      ]
+    }
+  },
+  {
+    "name": "iris",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\iris.npz",
+    "source_sha256": "84643843785156f315d2f015c99e379901cc2d180f081e69e1059c42cbd14263",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 4,
+    "num_classes": 3,
+    "original_classes": [
+      0,
+      1,
+      2
+    ],
+    "split": {
+      "train": 90,
+      "val": 30,
+      "test": 30
+    },
+    "class_counts": {
+      "train": [
+        30,
+        30,
+        30
+      ],
+      "val": [
+        10,
+        10,
+        10
+      ],
+      "test": [
+        10,
+        10,
+        10
+      ]
+    }
+  },
+  {
+    "name": "isolet",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\isolet.npz",
+    "source_sha256": "f708a2dcb9c68f64aa295091b480d26284503f8b7d416767097e9cf0a856f93a",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 617,
+    "num_classes": 26,
+    "original_classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "split": {
+      "train": 4677,
+      "val": 1560,
+      "test": 1560
+    },
+    "class_counts": {
+      "train": [
+        180,
+        180,
+        180,
+        180,
+        179,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        178,
+        180,
+        180,
+        180
+      ],
+      "val": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "test": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ]
+    }
+  },
+  {
+    "name": "kr_vs_kp",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\kr_vs_kp.npz",
+    "source_sha256": "543d611f7979d34d4c77e12299e58ab59545cee0ba7dccf33d5c1b5d057af8b7",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 73,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 1917,
+      "val": 639,
+      "test": 640
+    },
+    "class_counts": {
+      "train": [
+        916,
+        1001
+      ],
+      "val": [
+        305,
+        334
+      ],
+      "test": [
+        306,
+        334
+      ]
+    }
+  },
+  {
+    "name": "letter",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\letter.npz",
+    "source_sha256": "18f24928155e37a3d8fb823f658e5785c6d7fafe588970a979dcfef7b8e74fbc",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 16,
+    "num_classes": 26,
+    "original_classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "split": {
+      "train": 12000,
+      "val": 4000,
+      "test": 4000
+    },
+    "class_counts": {
+      "train": [
+        473,
+        460,
+        442,
+        483,
+        460,
+        465,
+        463,
+        440,
+        453,
+        448,
+        443,
+        457,
+        476,
+        469,
+        452,
+        482,
+        470,
+        455,
+        449,
+        478,
+        488,
+        458,
+        452,
+        472,
+        472,
+        440
+      ],
+      "val": [
+        158,
+        153,
+        147,
+        161,
+        154,
+        155,
+        155,
+        147,
+        151,
+        150,
+        148,
+        152,
+        158,
+        157,
+        151,
+        160,
+        156,
+        151,
+        150,
+        159,
+        162,
+        153,
+        150,
+        158,
+        157,
+        147
+      ],
+      "test": [
+        158,
+        153,
+        147,
+        161,
+        154,
+        155,
+        155,
+        147,
+        151,
+        149,
+        148,
+        152,
+        158,
+        157,
+        150,
+        161,
+        157,
+        152,
+        149,
+        159,
+        163,
+        153,
+        150,
+        157,
+        157,
+        147
+      ]
+    }
+  },
+  {
+    "name": "madelon",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\madelon.npz",
+    "source_sha256": "2992f16fc903646d77aa61fa01c785f319c1d72e0688d623ea7f5fbf5568ec16",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 500,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 1560,
+      "val": 520,
+      "test": 520
+    },
+    "class_counts": {
+      "train": [
+        780,
+        780
+      ],
+      "val": [
+        260,
+        260
+      ],
+      "test": [
+        260,
+        260
+      ]
+    }
+  },
+  {
+    "name": "magic",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\magic.npz",
+    "source_sha256": "c6aa452bbe1b523bca26ead81c288fa13691a507255d44f2a10c18353b0e22e6",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 10,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 11412,
+      "val": 3804,
+      "test": 3804
+    },
+    "class_counts": {
+      "train": [
+        7400,
+        4012
+      ],
+      "val": [
+        2466,
+        1338
+      ],
+      "test": [
+        2466,
+        1338
+      ]
+    }
+  },
+  {
+    "name": "mammography",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\mammography.npz",
+    "source_sha256": "40bba0b499f717f50d58f82fe1ea86bd3a77fb23d9f1a96c459bf13f4a62e7d8",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 6,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 6709,
+      "val": 2237,
+      "test": 2237
+    },
+    "class_counts": {
+      "train": [
+        6553,
+        156
+      ],
+      "val": [
+        2185,
+        52
+      ],
+      "test": [
+        2185,
+        52
+      ]
+    }
+  },
+  {
+    "name": "mice_protein",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\mice_protein.npz",
+    "source_sha256": "d86e0a9f0ae069ebf5569982a49d0a68949a9ad840521c233cd418633036e126",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 77,
+    "num_classes": 8,
+    "original_classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "split": {
+      "train": 648,
+      "val": 216,
+      "test": 216
+    },
+    "class_counts": {
+      "train": [
+        90,
+        81,
+        90,
+        81,
+        81,
+        63,
+        81,
+        81
+      ],
+      "val": [
+        30,
+        27,
+        30,
+        27,
+        27,
+        21,
+        27,
+        27
+      ],
+      "test": [
+        30,
+        27,
+        30,
+        27,
+        27,
+        21,
+        27,
+        27
+      ]
+    }
+  },
+  {
+    "name": "mushroom",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\mushroom.npz",
+    "source_sha256": "1ee0940872b887ba31a7bb78d5400d4995e4f9110444468e0a426d2bfa7b0807",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 116,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 4874,
+      "val": 1625,
+      "test": 1625
+    },
+    "class_counts": {
+      "train": [
+        2524,
+        2350
+      ],
+      "val": [
+        842,
+        783
+      ],
+      "test": [
+        842,
+        783
+      ]
+    }
+  },
+  {
+    "name": "nomao",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\nomao.npz",
+    "source_sha256": "0a329ead64b7ef52ddc934a27e7f39106c86f30a415c2a777648287d7636f40d",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 174,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 20679,
+      "val": 6893,
+      "test": 6893
+    },
+    "class_counts": {
+      "train": [
+        5906,
+        14773
+      ],
+      "val": [
+        1969,
+        4924
+      ],
+      "test": [
+        1969,
+        4924
+      ]
+    }
+  },
+  {
+    "name": "optdigits",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\optdigits.npz",
+    "source_sha256": "9e47806143f589cfb817c499fc2a606181fcb625eb488fa146c1e70a3af1bebc",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 64,
+    "num_classes": 10,
+    "original_classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "split": {
+      "train": 3372,
+      "val": 1124,
+      "test": 1124
+    },
+    "class_counts": {
+      "train": [
+        332,
+        343,
+        334,
+        344,
+        341,
+        335,
+        334,
+        340,
+        332,
+        337
+      ],
+      "val": [
+        111,
+        114,
+        112,
+        114,
+        113,
+        111,
+        112,
+        113,
+        111,
+        113
+      ],
+      "test": [
+        111,
+        114,
+        111,
+        114,
+        114,
+        112,
+        112,
+        113,
+        111,
+        112
+      ]
+    }
+  },
+  {
+    "name": "ozone_level_8hr",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\ozone_level_8hr.npz",
+    "source_sha256": "f0bd05e48dfe41cfd9dad04dc06f2b7fbe1790f9d3b1447b618bb4b301384329",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 72,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 1520,
+      "val": 507,
+      "test": 507
+    },
+    "class_counts": {
+      "train": [
+        1424,
+        96
+      ],
+      "val": [
+        475,
+        32
+      ],
+      "test": [
+        475,
+        32
+      ]
+    }
+  },
+  {
+    "name": "page_blocks",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\page_blocks.npz",
+    "source_sha256": "911c8816a82be594b5853ab39f50224246735cf7972f73032782a1273b3bd245",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 10,
+    "num_classes": 5,
+    "original_classes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "split": {
+      "train": 3283,
+      "val": 1095,
+      "test": 1095
+    },
+    "class_counts": {
+      "train": [
+        2947,
+        197,
+        17,
+        53,
+        69
+      ],
+      "val": [
+        983,
+        66,
+        6,
+        17,
+        23
+      ],
+      "test": [
+        983,
+        66,
+        5,
+        18,
+        23
+      ]
+    }
+  },
+  {
+    "name": "pc1",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\pc1.npz",
+    "source_sha256": "bfcec49d925f5aa32787669c1f4051ac40027694f6f72518620d5627571e7bda",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 21,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 665,
+      "val": 222,
+      "test": 222
+    },
+    "class_counts": {
+      "train": [
+        619,
+        46
+      ],
+      "val": [
+        206,
+        16
+      ],
+      "test": [
+        207,
+        15
+      ]
+    }
+  },
+  {
+    "name": "pendigits",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\pendigits.npz",
+    "source_sha256": "1ec9f060fc757c784866440f8798ab993ee54092652223b9897a2147249e5d5a",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 16,
+    "num_classes": 10,
+    "original_classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "split": {
+      "train": 6594,
+      "val": 2199,
+      "test": 2199
+    },
+    "class_counts": {
+      "train": [
+        685,
+        686,
+        686,
+        633,
+        686,
+        633,
+        634,
+        685,
+        633,
+        633
+      ],
+      "val": [
+        229,
+        228,
+        229,
+        211,
+        229,
+        211,
+        211,
+        229,
+        211,
+        211
+      ],
+      "test": [
+        229,
+        229,
+        229,
+        211,
+        229,
+        211,
+        211,
+        228,
+        211,
+        211
+      ]
+    }
+  },
+  {
+    "name": "phoneme",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\phoneme.npz",
+    "source_sha256": "45a95a89cf056bb940720c44a05c9c343971f15bcfd2a3daf346ff378e72f980",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 5,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 3242,
+      "val": 1081,
+      "test": 1081
+    },
+    "class_counts": {
+      "train": [
+        2290,
+        952
+      ],
+      "val": [
+        764,
+        317
+      ],
+      "test": [
+        764,
+        317
+      ]
+    }
+  },
+  {
+    "name": "pima",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\pima.npz",
+    "source_sha256": "352945211094bd7220be7fd2201d5b2aa6b79bb317c088a6c38fea33a1ce5d41",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 8,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 460,
+      "val": 154,
+      "test": 154
+    },
+    "class_counts": {
+      "train": [
+        300,
+        160
+      ],
+      "val": [
+        100,
+        54
+      ],
+      "test": [
+        100,
+        54
+      ]
+    }
+  },
+  {
+    "name": "ringnorm",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\ringnorm.npz",
+    "source_sha256": "7520d443d42c5b73e18e9c0459677948090518bda0f3a9526100fbe49b78350f",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 20,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 4440,
+      "val": 1480,
+      "test": 1480
+    },
+    "class_counts": {
+      "train": [
+        2198,
+        2242
+      ],
+      "val": [
+        733,
+        747
+      ],
+      "test": [
+        733,
+        747
+      ]
+    }
+  },
+  {
+    "name": "satimage",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\satimage.npz",
+    "source_sha256": "c19598221d456bc3c87d945a5a8cb3bcd74c99c212abbd08ffd1f60cb93c2440",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 36,
+    "num_classes": 6,
+    "original_classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "split": {
+      "train": 3858,
+      "val": 1286,
+      "test": 1286
+    },
+    "class_counts": {
+      "train": [
+        919,
+        421,
+        814,
+        375,
+        425,
+        904
+      ],
+      "val": [
+        306,
+        141,
+        271,
+        125,
+        141,
+        302
+      ],
+      "test": [
+        306,
+        141,
+        271,
+        125,
+        141,
+        302
+      ]
+    }
+  },
+  {
+    "name": "sick",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\sick.npz",
+    "source_sha256": "d24f20c519ecc454cf56239a479577c4e6a1e52a0d9b393041686449dd24d9e8",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 52,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 2262,
+      "val": 755,
+      "test": 755
+    },
+    "class_counts": {
+      "train": [
+        2123,
+        139
+      ],
+      "val": [
+        709,
+        46
+      ],
+      "test": [
+        709,
+        46
+      ]
+    }
+  },
+  {
+    "name": "sonar",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\sonar.npz",
+    "source_sha256": "114aa38340be32d5141685ed9fe6ab399aed0581a5a92227375718e25a418d08",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 60,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 124,
+      "val": 42,
+      "test": 42
+    },
+    "class_counts": {
+      "train": [
+        66,
+        58
+      ],
+      "val": [
+        23,
+        19
+      ],
+      "test": [
+        22,
+        20
+      ]
+    }
+  },
+  {
+    "name": "spambase",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\spambase.npz",
+    "source_sha256": "35c8dcd877578c55d82aab9fecd7dccdeee1d1e271f9b7df0f7fe7e2fb76a055",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 57,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 2760,
+      "val": 920,
+      "test": 921
+    },
+    "class_counts": {
+      "train": [
+        1672,
+        1088
+      ],
+      "val": [
+        558,
+        362
+      ],
+      "test": [
+        558,
+        363
+      ]
+    }
+  },
+  {
+    "name": "steel_plates_fault",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\steel_plates_fault.npz",
+    "source_sha256": "eb1b60b995aa881e97629cc79a492eca7d002da637a0392ea1277dd180129a14",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 27,
+    "num_classes": 7,
+    "original_classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "split": {
+      "train": 1164,
+      "val": 388,
+      "test": 389
+    },
+    "class_counts": {
+      "train": [
+        241,
+        33,
+        235,
+        404,
+        94,
+        43,
+        114
+      ],
+      "val": [
+        80,
+        11,
+        78,
+        134,
+        32,
+        15,
+        38
+      ],
+      "test": [
+        81,
+        11,
+        78,
+        135,
+        32,
+        14,
+        38
+      ]
+    }
+  },
+  {
+    "name": "texture",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\texture.npz",
+    "source_sha256": "97c0623eaf525c58485276ba6f7e0adfe2e8e2e09e1410daa7217a720350f46e",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 40,
+    "num_classes": 11,
+    "original_classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "split": {
+      "train": 3300,
+      "val": 1100,
+      "test": 1100
+    },
+    "class_counts": {
+      "train": [
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300
+      ],
+      "val": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "test": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ]
+    }
+  },
+  {
+    "name": "tic_tac_toe",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\tic_tac_toe.npz",
+    "source_sha256": "9a309ba60f3ffeaf2ff912dc6b23cad55bab01a2172ee2c0c41cad1b6916779b",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 27,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 574,
+      "val": 192,
+      "test": 192
+    },
+    "class_counts": {
+      "train": [
+        199,
+        375
+      ],
+      "val": [
+        66,
+        126
+      ],
+      "test": [
+        67,
+        125
+      ]
+    }
+  },
+  {
+    "name": "twonorm",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\twonorm.npz",
+    "source_sha256": "e24fdd8c69d197a8d9b9ff1af07b4595aa21b4de0d089059725febbe67ef1798",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 20,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 4440,
+      "val": 1480,
+      "test": 1480
+    },
+    "class_counts": {
+      "train": [
+        2221,
+        2219
+      ],
+      "val": [
+        741,
+        739
+      ],
+      "test": [
+        741,
+        739
+      ]
+    }
+  },
+  {
+    "name": "vehicle",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\vehicle.npz",
+    "source_sha256": "de577e49a7f635b0e6529de55c84f5e4222d2d895a7d8e9fed500e1cbfc04a81",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 18,
+    "num_classes": 4,
+    "original_classes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "split": {
+      "train": 507,
+      "val": 169,
+      "test": 170
+    },
+    "class_counts": {
+      "train": [
+        130,
+        128,
+        130,
+        119
+      ],
+      "val": [
+        44,
+        42,
+        43,
+        40
+      ],
+      "test": [
+        44,
+        42,
+        44,
+        40
+      ]
+    }
+  },
+  {
+    "name": "vowel",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\vowel.npz",
+    "source_sha256": "b5d9e93f98c1ed1951a88f61b3961ae1da2796cac0e5224b7c75a448d50a7205",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 10,
+    "num_classes": 11,
+    "original_classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "split": {
+      "train": 594,
+      "val": 198,
+      "test": 198
+    },
+    "class_counts": {
+      "train": [
+        54,
+        54,
+        54,
+        54,
+        54,
+        54,
+        54,
+        54,
+        54,
+        54,
+        54
+      ],
+      "val": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "test": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ]
+    }
+  },
+  {
+    "name": "waveform",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\waveform.npz",
+    "source_sha256": "1e46fedeac4abc74c55be6273a06d7f539d451f34b3d136a074508b54b08fa05",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 40,
+    "num_classes": 3,
+    "original_classes": [
+      0,
+      1,
+      2
+    ],
+    "split": {
+      "train": 3000,
+      "val": 1000,
+      "test": 1000
+    },
+    "class_counts": {
+      "train": [
+        1016,
+        991,
+        993
+      ],
+      "val": [
+        338,
+        331,
+        331
+      ],
+      "test": [
+        338,
+        331,
+        331
+      ]
+    }
+  },
+  {
+    "name": "wilt",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\wilt.npz",
+    "source_sha256": "adc4e818d31c3d023e2aff5d81217a2ae083ae92cecdd34dc9c892bbd9510f85",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 5,
+    "num_classes": 2,
+    "original_classes": [
+      0,
+      1
+    ],
+    "split": {
+      "train": 2903,
+      "val": 968,
+      "test": 968
+    },
+    "class_counts": {
+      "train": [
+        2746,
+        157
+      ],
+      "val": [
+        916,
+        52
+      ],
+      "test": [
+        916,
+        52
+      ]
+    }
+  },
+  {
+    "name": "wine",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\wine.npz",
+    "source_sha256": "174cc03216e28477503a8dd02a547c77a77c996a976828c1fa2e8d6bd77cc335",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 13,
+    "num_classes": 3,
+    "original_classes": [
+      0,
+      1,
+      2
+    ],
+    "split": {
+      "train": 106,
+      "val": 36,
+      "test": 36
+    },
+    "class_counts": {
+      "train": [
+        35,
+        43,
+        28
+      ],
+      "val": [
+        12,
+        14,
+        10
+      ],
+      "test": [
+        12,
+        14,
+        10
+      ]
+    }
+  },
+  {
+    "name": "yeast",
+    "source_path": "G:\\내 드라이브\\softgate_research_paper\\data\\tabular_rerun\\openml50\\yeast.npz",
+    "source_sha256": "6213d543f27ffbbfcb3046c7d7d00bc3ecc26c170d7b785267e26435da6d3b1b",
+    "source_format": "legacy_npz_v1",
+    "input_dim": 8,
+    "num_classes": 10,
+    "original_classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "split": {
+      "train": 890,
+      "val": 297,
+      "test": 297
+    },
+    "class_counts": {
+      "train": [
+        278,
+        3,
+        21,
+        26,
+        31,
+        98,
+        146,
+        257,
+        12,
+        18
+      ],
+      "val": [
+        92,
+        1,
+        7,
+        9,
+        10,
+        33,
+        49,
+        86,
+        4,
+        6
+      ],
+      "test": [
+        93,
+        1,
+        7,
+        9,
+        10,
+        32,
+        49,
+        86,
+        4,
+        6
+      ]
+    }
+  }
+]

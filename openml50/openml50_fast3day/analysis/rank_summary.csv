@@ -1,0 +1,11 @@
+﻿activation,mean_rank,n_tasks
+poly,4.76,50
+mish,4.86,50
+sinlu,4.86,50
+silu,4.9,50
+poly_phase_weighted,4.93,50
+gelu,4.97,50
+relu,5.07,50
+poly_phase_joint,5.26,50
+tanh,6.85,50
+sigmoid,8.54,50

@@ -1,0 +1,2 @@
+﻿metric,model,n_activations,n_datasets_complete,p_value,statistic,test
+test_balanced_accuracy_mean,mlp5,10,50,1.473414513654757e-12,75.15402524200466,friedman

@@ -1,0 +1,27 @@
+{
+  "analysis": "copy-free aggregate recomputation",
+  "coverage": {
+    "rows": 2500,
+    "datasets": 50,
+    "activations": 10,
+    "seeds": [
+      1001,
+      1002,
+      1003,
+      1004,
+      1005
+    ],
+    "duplicates": 0,
+    "missing": 0,
+    "unexpected": 0,
+    "valid": true
+  },
+  "friedman": {
+    "statistic": 90.0558122568095,
+    "pvalue": 1.5866255896698056e-15
+  },
+  "tie_margin": 0.001,
+  "bootstrap_samples": 10000,
+  "bootstrap_seed": 20260804,
+  "warning": "Old-to-new deltas combine initialization tuning with larger HPO/rerank budgets; they are not the causal effect of initialization alone."
+}

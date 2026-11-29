@@ -1,0 +1,33 @@
+{
+  "title": "Code, per-run results, and pre-specification records for \"Learning or Initial Shape? Separating the Sources of Gain in Learnable Activation Functions\"",
+  "upload_type": "software",
+  "description": "<p>Experiment notebooks, per-run result files, analysis scripts, figures, and the dated pre-specification records supporting the manuscript <em>Learning or Initial Shape? Separating the Sources of Gain in Learnable Activation Functions</em>. See README.md for the layout.</p><p>The code (notebooks and .py scripts) is released under the MIT License (LICENSE). The result files, tables, figures, and pre-specification records are released under the Creative Commons Attribution 4.0 International License (LICENSE-DATA). The datasets themselves are not redistributed.</p>",
+  "creators": [
+    {
+      "name": "Jeon, Seung Yoon",
+      "affiliation": "Sejong University, Department of Mechanical Engineering"
+    },
+    {
+      "name": "Kim, Jehui",
+      "affiliation": "Sejong University, Department of Physics and Astronomy"
+    },
+    {
+      "name": "Yoon, Jin Hee",
+      "affiliation": "Sejong University, Department of Artificial Intelligence and Information Technology"
+    },
+    {
+      "name": "Oh, Sung-Kwun",
+      "affiliation": "Linyi University, School of Automation and Electrical Engineering; University of Suwon, Department of Electrical Engineering"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "learnable activation functions",
+    "trained-versus-frozen control",
+    "equivalence testing",
+    "time series classification",
+    "tabular classification",
+    "image classification"
+  ]
+}

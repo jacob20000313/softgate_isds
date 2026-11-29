@@ -1,0 +1,51 @@
+dataset,name_in_paper,openml_data_id,rows,encoded_features,classes
+adult,adult,1590,48842,104,2
+australian,australian,29,690,44,2
+bank_marketing,bank marketing,1461,45211,51,2
+banknote_authentication,banknote,1462,1372,4,2
+bioresponse,bioresponse,4134,3751,1776,2
+breast_cancer,breast cancer,1510,569,30,2
+car,car,40975,1728,21,4
+climate_model_crashes,climate model crashes,40994,540,18,2
+cnae_9,cnae 9,1468,1080,856,9
+connect_4,connect 4,40668,67557,126,3
+credit_g,credit g,31,1000,61,2
+electricity,electricity,151,45312,14,2
+first_order_theorem_proving,first order thm.\ proving,1475,6118,51,6
+gisette,gisette,41026,7000,5000,2
+glass,glass,41,214,9,6
+haberman,haberman,43,306,3,2
+har,har,1478,10299,561,6
+ionosphere,ionosphere,59,351,34,2
+iris,iris,61,150,4,3
+isolet,isolet,300,7797,617,26
+kr_vs_kp,kr vs kp,3,3196,73,2
+letter,letter,6,20000,16,26
+madelon,madelon,1485,2600,500,2
+magic,magic,1120,19020,10,2
+mammography,mammography,310,11183,6,2
+mice_protein,mice protein,40966,1080,77,8
+mushroom,mushroom,24,8124,116,2
+nomao,nomao,1486,34465,174,2
+optdigits,optdigits,28,5620,64,10
+ozone_level_8hr,ozone level 8hr,1487,2534,72,2
+page_blocks,page blocks,30,5473,10,5
+pc1,pc1,1068,1109,21,2
+pendigits,pendigits,32,10992,16,10
+phoneme,phoneme,1489,5404,5,2
+pima,pima,37,768,8,2
+ringnorm,ringnorm,1496,7400,20,2
+satimage,satimage,182,6430,36,6
+sick,sick,38,3772,52,2
+sonar,sonar,40,208,60,2
+spambase,spambase,44,4601,57,2
+steel_plates_fault,steel plates fault,40982,1941,27,7
+texture,texture,40499,5500,40,11
+tic_tac_toe,tic tac toe,50,958,27,2
+twonorm,twonorm,1507,7400,20,2
+vehicle,vehicle,54,846,18,4
+vowel,vowel,307,990,10,11
+waveform,waveform,60,5000,40,3
+wilt,wilt,40983,4839,5,2
+wine,wine,187,178,13,3
+yeast,yeast,181,1484,8,10

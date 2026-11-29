@@ -12,9 +12,10 @@ unchanged, because the record of every round is part of the evidence.
 
 | Path | Contents |
 |---|---|
-| `paper1/` | Scripts, figures and tables of the paper: `make_fig_contrasts.py` rebuilds every trained-versus-frozen contrast from the per-run results in `notebooks/` and writes the 95% dataset-bootstrap intervals (`contrast_intervals.csv`), the per-dataset differences (`per_dataset_contrasts.csv`) and Fig. 4; `make_fig_decomp.py` draws Fig. 1. |
+| `paper1/` | Scripts, figures and tables of the paper: `make_fig_contrasts.py` rebuilds every trained-versus-frozen contrast from the per-run results in `notebooks/` and writes the 95% dataset-bootstrap intervals (`contrast_intervals.csv`), the per-dataset differences (`per_dataset_contrasts.csv`) and Fig. 4; `make_fig_decomp.py` draws Fig. 1; `recompute_openml50.py` recomputes the numbers of the 50-dataset OpenML benchmark (Supplementary Section S7 and the two benchmark figures of Section 5.1) from `openml50/` and checks each against the paper. |
 | `preregistrations/` | The dated internal records written before the runs, how each was kept, and `evidence_manifest.csv` (file times and SHA-256 digests). They list thirty-seven endpoints of the combined manuscript (its Table 14); the endpoints that concern the paper are in its Supplementary Section S6. Start with its `README.md`. |
 | `notebooks/<N>차/` | One folder per experimental round (`N차` = round *N*), copied without edits: the Colab notebooks, per-run results (`results/`), aggregate tables (`tables/`), figures (`figs/`), and for rounds 12–16 the standalone record and the run log. |
+| `openml50/` | The 50-dataset OpenML benchmark (Supplementary Section S7), run by a co-author and copied from their output folders without edits: per-run results and gate parameters under the tuned-initialization protocol (`openml50_learned_init_hpo/combined_analysis/paper_ready/`) with the analysis tables the paper reports (`openml50_learned_init_hpo/combined_analysis_fast/`), the runs and analysis of the protocol that starts every gate at SiLU (`openml50_fast3day/analysis/`), and the loader manifest (`data_prepare/`). `openml50_datasets.csv` maps each dataset to its OpenML `data_id`. The `run_dir` and `source_path` fields hold the co-author's Google Drive paths. |
 | `figures/` | Figure files and scripts of the combined manuscript. |
 
 "Registered" and "registration" in the folder names and notebooks mean these
@@ -22,7 +23,7 @@ dated internal records; they are not entries in a third-party registry, and the
 paper calls the endpoints *pre-specified*.
 
 Folder names, file names, and notebook comments are partly in Korean.
-Experiment IDs `S1`–`S29` below are the IDs used inside the notebooks and result
+Experiment IDs `S1`–`S30` below are the IDs used inside the notebooks and result
 files; they are not the section numbers of the supplement.
 
 ## Rounds
@@ -46,8 +47,15 @@ files; they are not the section numbers of the supplement.
 | 16 | `S26_초기값지도.ipynb` | S26: initialization grid | standalone registration document |
 | 17 | `S27_UCR_학습대고정.ipynb`, `S28_합성과제_원인분석.ipynb` | S27: five arms on all 123 UCR datasets, SinLU, equal-budget search; S28: constructed-task ablation | not pre-registered; not counted in Table 14 |
 | 18 | `S29_합성과제_위치거리_SiLU출발.ipynb` | S29: placement and distance from SiLU, learning from SiLU, on the constructed task | not pre-registered; not counted in Table 14 |
+| 19 | `S30_CIFAR_학습대고정.ipynb` | S30: trained vs frozen on CIFAR-10 and CIFAR-100, ResNet-18, seven arms, 70 runs | not pre-registered; analysis fixed in the notebook before the runs |
 
 Files ending in `_smoke` come from the short pipeline check (`SMOKE = True`) run before each full run.
+
+Round 19's notebook keeps the outputs of its second Colab session (NVIDIA L4,
+bfloat16), which resumed after twelve runs had finished on a T4 (float16).
+`results/S30_cifar.csv` records the GPU of each run. One run (CIFAR-10,
+`PReLU_trained`, seed 7) was interrupted after 60 epochs on the T4, resumed from
+its checkpoint on the L4, and is recorded with the L4.
 
 ## Data
 
@@ -57,7 +65,9 @@ No dataset is redistributed here; every per-run result file is.
   `aeon.datasets.load_classification` (rounds 2–3 use `tslearn`) and cache it as
   `softgate_pa/cache/ucr_<name>.npz`. Those cache files are not included.
 - **OpenML.** Datasets are fetched by `data_id`; the identifiers are in the
-  notebooks of rounds 10 and 12.
+  notebooks of rounds 10 and 12 and, for the 50-dataset benchmark, in
+  `openml50/openml50_datasets.csv`.
+- **CIFAR-10 and CIFAR-100.** Round 19 downloads them with `torchvision.datasets`.
 - **CWRU, Paderborn, MaFaulDa.** The raw files come from their distributors and
   are read from a Google Drive folder; `notebooks/10차/S13_회전기계_캐시변환.ipynb`
   converts them.
@@ -80,15 +90,16 @@ print(len(rows) - len(bad), "of", len(rows), "files match", bad)
 
 ## Not in this repository
 
-The 50-dataset OpenML benchmark standing (Supplementary Section S7 of the paper)
-was run on a co-author's machine, and its code and per-run results are not yet
-included. The tabular trained-versus-frozen
-controls (rounds 10 and 12) are.
+The training code of the 50-dataset OpenML benchmark (Supplementary Section S7
+of the paper), which was run on a co-author's machine, is not yet included. Its
+per-run results and analysis tables are, in `openml50/`, and every number the
+paper reports from it can be recomputed with `paper1/recompute_openml50.py`. The
+tabular trained-versus-frozen controls (rounds 10 and 12) are in `notebooks/`.
 
 ## License
 
 The code (notebooks and `.py` scripts) is released under the MIT License
 (`LICENSE`). The result files, tables, figures, and pre-specification records
 are released under the Creative Commons Attribution 4.0 International License
-(CC BY 4.0; `LICENSE-DATA`). The datasets themselves (UCR, OpenML, CWRU,
-Paderborn, MaFaulDa) are not part of this repository and keep their own terms.
+(CC BY 4.0; `LICENSE-DATA`). The datasets themselves (UCR, OpenML, CIFAR,
+CWRU, Paderborn, MaFaulDa) are not part of this repository and keep their own terms.
