@@ -1,5 +1,7 @@
 # softgate_isds
 
+[![DOI](https://zenodo.org/badge/github/1416688634.svg)](https://doi.org/10.5281/zenodo.24643458)
+
 Code, per-run results, and pre-specification records for the manuscript
 *Learning or Initial Shape? Separating the Sources of Gain in Learnable
 Activation Functions*.
